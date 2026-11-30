@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23T21:17:22.665Z",
+  "updated": "2026-11-30T22:29:02.895Z",
   "source": "NASA ADS",
   "query": "(author:\"Fogle, M\" OR author:\"Loch, S\" OR author:\"Gall, A\" OR author:\"Bodewits, D\" OR author:\"Noonan, J\" OR author:\"Bromley, S\" OR author:\"Xing, Z\" OR author:\"Oset, S\") AND (aff:\"Auburn\" OR full:\"Auburn\")",
   "note": "Set ADS_API_TOKEN to refresh recent papers.",
